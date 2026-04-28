@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6Jv6ppCOw4G" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">The First Day Manager (Scenario)</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="The_First_Day_Manager_(Scenario)_ORG">
+    <organization identifier="The_First_Day_Manager_(Scenario)_ORG">
+      <title>The First Day Manager (Scenario)</title>
+      <item identifier="The_First_Day_Manager_(Scenario)_SCO" isvisible="true" identifierref="__6Jv6ppCOw4G_RES">
+        <title>The First Day Manager (Scenario)</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6Jv6ppCOw4G_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="story_content/6bJlzalDfp6_44100_48_0.mp3" />
+      <file href="story_content/5aENOf416xw_captions.js" />
+      <file href="story_content/video_6Mp5KioZHJs_5_48_406x228.mp4" />
+      <file href="mobile/poster_5tAzJoyio8T_video_6Mp5KioZHJs_5_48_406x228.jpg" />
+      <file href="story_content/video_5s4KILvrXWj_5_48_608x340.mp4" />
+      <file href="mobile/poster_5W0wC3x5cKP_video_5s4KILvrXWj_5_48_608x340.jpg" />
+      <file href="story_content/6lHGNQg8UI1_44100_48_0.mp3" />
+      <file href="story_content/video_6KIyP5K3uCc_5_48_722x402.mp4" />
+      <file href="mobile/poster_5gSoBnx83Vf_video_6KIyP5K3uCc_5_48_722x402.jpg" />
+      <file href="mobile/6BK3SC4iM1h.png" />
+      <file href="story_content/5mabSAWn12B_44100_48_0.mp3" />
+      <file href="mobile/6q67LqcxLFg.png" />
+      <file href="mobile/5WOqDNXRILE.png" />
+      <file href="mobile/6psbSwdJ66X.png" />
+      <file href="story_content/6oCoCXrjLlP_44100_48_0.mp3" />
+      <file href="mobile/6oDG7HZg6mh.png" />
+      <file href="story_content/5aDD9ngD0jk_44100_48_0.mp3" />
+      <file href="story_content/6gudNU5aExp_44100_48_0.mp3" />
+      <file href="story_content/5fFajgoWE76_captions.js" />
+      <file href="story_content/5xhxcEXEPIt_44100_48_0.mp3" />
+      <file href="story_content/680ZKPY2WFN_44100_48_0.mp3" />
+      <file href="story_content/6n8vHFxe3e1_captions.js" />
+      <file href="mobile/5pTco0JOaaW.png" />
+      <file href="story_content/5kOoV8ABYZP_44100_48_0.mp3" />
+      <file href="story_content/5ae3h8eCKah_44100_48_0.mp3" />
+      <file href="story_content/6reNaepcG1P_captions.js" />
+      <file href="story_content/video_6XKTiqaZC8i_5_48_728x404.mp4" />
+      <file href="mobile/poster_6X3H20dNWTp_video_6XKTiqaZC8i_5_48_728x404.jpg" />
+      <file href="story_content/5fBVDZ2igLd_captions.js" />
+      <file href="story_content/62cPrNVDItV_44100_48_0.mp3" />
+      <file href="story_content/6PztnLxLrZc_44100_48_0.mp3" />
+      <file href="story_content/5xtIxEZ7lK1_captions.js" />
+      <file href="story_content/6JLfgY00fSb_44100_48_0.mp3" />
+      <file href="story_content/5YWU4phfjAx_captions.js" />
+      <file href="story_content/6iReU4hVPzD_44100_48_0.mp3" />
+      <file href="mobile/poster_6bHH9NoKmSO_video_6XKTiqaZC8i_5_48_728x404.jpg" />
+      <file href="story_content/video_5fvGXBB5lRb_5_48_348x410.mp4" />
+      <file href="mobile/poster_69JqMGNnUvB_video_5fvGXBB5lRb_5_48_348x410.jpg" />
+      <file href="story_content/5qm7HqfJc4U_44100_48_0.mp3" />
+      <file href="story_content/video_6Y3dt4UF58W_5_48_314x418.mp4" />
+      <file href="mobile/poster_5vY4W6J3gnc_video_6Y3dt4UF58W_5_48_314x418.jpg" />
+      <file href="story_content/5fWFGNDqpkw_44100_48_0.mp3" />
+      <file href="mobile/6Td4BFEfxjU.png" />
+      <file href="story_content/6PhWiCBLdWe_captions.js" />
+      <file href="mobile/6RpHAr9bcS3.png" />
+      <file href="story_content/5bOWkLquIqg_44100_48_0.mp3" />
+      <file href="story_content/6eohmx63DzR_44100_48_0.mp3" />
+      <file href="story_content/6QeY1f2G4L2_44100_48_0.mp3" />
+      <file href="story_content/5w6I7pTTofP_44100_48_0.mp3" />
+      <file href="story_content/6NXv6y8fjt4_captions.js" />
+      <file href="story_content/6OvQXgI9RgA_44100_48_0.mp3" />
+      <file href="story_content/video_6l0sB4ojOTZ_5_48_884x496.mp4" />
+      <file href="mobile/poster_6ZPLQaGVqN3_video_6l0sB4ojOTZ_5_48_884x496.jpg" />
+      <file href="story_content/5xY8wnr6uQM_44100_48_0.mp3" />
+      <file href="story_content/5mveHA5FKLA_captions.js" />
+      <file href="story_content/5ZNGB3jCfGW_44100_48_0.mp3" />
+      <file href="story_content/5cp2qv6NW5m_captions.js" />
+      <file href="story_content/5cqUYjPupay_44100_48_0.mp3" />
+      <file href="story_content/6ed4SANPgQp_44100_48_0.mp3" />
+      <file href="story_content/6dHN6yQkFD9_44100_48_0.mp3" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5vOa2EbiemD.js" />
+      <file href="html5/data/js/67E32RVozpS.js" />
+      <file href="html5/data/js/68Vru0Bx5M1.js" />
+      <file href="html5/data/js/6bWCsUORPUZ.js" />
+      <file href="html5/data/js/6eqdNOImAUm.js" />
+      <file href="html5/data/js/6LI7caj1r19.js" />
+      <file href="html5/data/js/6mqq2fyEWp4.js" />
+      <file href="html5/data/js/6Tc4mBNefAu.js" />
+      <file href="html5/data/js/6YyRYUBLlTY.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
